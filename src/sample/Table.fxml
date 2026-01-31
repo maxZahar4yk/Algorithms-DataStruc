@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.*?>
+<?import javafx.scene.text.*?>
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="1000.0" prefWidth="1300.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="sample.Table">
+   <children>
+      <TableView fx:id="table_students" layoutY="53.0" prefHeight="808.0" prefWidth="1300.0">
+        <columns>
+          <TableColumn fx:id="name" prefWidth="359.0" text="ПІБ" />
+          <TableColumn fx:id="group" minWidth="0.0" prefWidth="157.0" text="Група" />
+            <TableColumn fx:id="id" prefWidth="255.0" text="Номер квитка" />
+            <TableColumn fx:id="equal_mark" prefWidth="139.0" text="Середня оцінка" />
+            <TableColumn fx:id="list_marks" minWidth="0.0" prefWidth="389.0" text="Оцінки із усіх предметів" />
+        </columns>
+      </TableView>
+       <Label layoutX="569.0" layoutY="14.0" text="Список студентів">
+           <font>
+               <Font name="Verdana" size="24.0" />
+           </font>
+       </Label>
+      <Button fx:id="add" layoutX="27.0" layoutY="871.0" mnemonicParsing="false" onMouseClicked="#Add_Student" prefHeight="49.0" prefWidth="241.0" text="Додати студента автоматично" />
+      <Button fx:id="changesize" layoutX="1087.0" layoutY="928.0" mnemonicParsing="false" onMouseClicked="#changeSize" prefHeight="49.0" prefWidth="178.0" text="Переписати БД" />
+      <Button fx:id="delete" layoutX="27.0" layoutY="928.0" mnemonicParsing="false" onMouseClicked="#deleteStudent" prefHeight="49.0" prefWidth="241.0" text="Видалити студента" />
+      <Button fx:id="changesize1" layoutX="1087.0" layoutY="871.0" mnemonicParsing="false" onMouseClicked="#adding_n_students" prefHeight="49.0" prefWidth="178.0" text="Змінити розмір БД" />
+      <Button fx:id="add11" layoutX="556.0" layoutY="904.0" mnemonicParsing="false" onMouseClicked="#Start_testing" prefHeight="49.0" prefWidth="241.0" text="Розпочати тестування" />
+   </children>
+</AnchorPane>
